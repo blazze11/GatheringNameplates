@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Gathering Nameplates
+## Notes: Herb and ore nameplates with Auctionator prices or profession skill.
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Flower_02
+## SavedVariables: GatheringNameplatesDB
+
+GatheringNodes.lua
+GatheringNameplates.lua
