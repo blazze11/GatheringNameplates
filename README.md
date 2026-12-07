@@ -28,6 +28,4 @@ Extract the `GatheringNameplates/` folder into `World of Warcraft/_forever_/Inte
 
 In WowUp, choose the Forever client and use **Install from URL** with the [Gathering Nameplates repository](https://github.com/blazze11/GatheringNameplates).
 
-If you are moving from Forever Readout, update it to 1.38.0 and leave both addons enabled for the first login. Gathering Nameplates copies your previous gathering preferences when it has no saved settings of its own. Your changes are then saved under `GatheringNameplatesDB`. Gathering Nameplates runs independently after the import.
-
 See [Forever herb objects](https://db.icy-veins.com/wow-forever/objects/herb/), [herbalism skill thresholds](https://warcraft.wiki.gg/wiki/Forever_herbalism_techniques), [Forever mining objects](https://db.icy-veins.com/wow-forever/objects/mining-node/), and [mining skill thresholds](https://www.method.gg/wow-forever/mining-in-wow-forever-leveling-guide-mining-items-enchants-trainers) for the node data.
