@@ -2,6 +2,14 @@
 
 Gathering Nameplates adds a label above the herb or ore deposit selected by WoW Forever's **Interact Key** when the game exposes a nameplate for it. The node's name sits above a tapered underline and glow colored from the harvested item's icon.
 
+## In game
+
+| Mountain Silversage in range | Mountain Silversage out of range |
+| --- | --- |
+| ![Bright Mountain Silversage name and price](.previews/herb-in-range.png) | ![Dimmed Mountain Silversage name and price](.previews/herb-out-of-range.png) |
+
+![Rich Thorium Vein with a red name when Mining skill is too low](.previews/ore-insufficient-skill.png)
+
 ## Settings
 
 Open **WoW Settings → AddOns → Gathering Nameplates**. Turn on **Show herb nameplates** or **Show ore nameplates** independently.
@@ -17,6 +25,8 @@ Veins that yield the same ore share its color and price. For example, Rich Thori
 ## Installation and import
 
 Extract the `GatheringNameplates/` folder into `World of Warcraft/_forever_/Interface/AddOns/`, then restart the client. Auctionator supplies prices when it is loaded and has a cached entry. The addon uses the game's current Interact settings.
+
+In WowUp, choose the Forever client and use **Install from URL** with the [Gathering Nameplates repository](https://github.com/blazze11/GatheringNameplates).
 
 If you are moving from Forever Readout, update it to 1.38.0 and leave both addons enabled for the first login. Gathering Nameplates copies your previous gathering preferences when it has no saved settings of its own. Your changes are then saved under `GatheringNameplatesDB`. Gathering Nameplates runs independently after the import.
 
