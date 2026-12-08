@@ -8,7 +8,9 @@ Gathering Nameplates adds a label above the herb or ore deposit selected by WoW 
 | --- | --- |
 | ![Bright Mountain Silversage name and price](.previews/herb-in-range.png) | ![Dimmed Mountain Silversage name and price](.previews/herb-out-of-range.png) |
 
-| ![Rich Thorium Vein with a red name when Mining skill is too low](.previews/ore-insufficient-skill.png) |
+| Rich Thorium Vein | Black Lotus |
+| --- | --- |
+| ![Rich Thorium Vein with a red name when Mining skill is too low](.previews/ore-insufficient-skill.png) | ![Black Lotus nameplate showing required Herbalism skill 300 and a price of 14 gold each](.previews/black-lotus.png) |
 
 ## WoW setup
 
