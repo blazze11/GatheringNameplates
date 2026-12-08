@@ -3,7 +3,7 @@ local unit = "softinteract"
 local skillLines = { herb = 182, ore = 186 }
 local updateInterval = 0.1
 local defaults = {
-    enabled = false, oreEnabled = false, difficultyColor = false, showRequiredSkill = true, lowerText = "price",
+    enabled = true, oreEnabled = true, difficultyColor = true, showRequiredSkill = true, lowerText = "price",
     nameSize = 14, priceSize = 11, rangeOpacity = 55,
 }
 local settings
