@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Gathering Nameplates
-## Notes: Herb and ore nameplates with Auctionator prices or profession skill.
-## Version: 1.0.1
+## Notes: Nameplates and cast bars for herbs, ore and fishing bobbers. Optional prices from Auctionator or TradeSkillMaster.
+## Version: 1.1.0
 ## IconTexture: Interface\Icons\INV_Misc_Flower_02
 ## SavedVariables: GatheringNameplatesDB
 
